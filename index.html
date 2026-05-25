@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/ec5a48e3b6.js" crossorigin="anonymous"></script>
+    <title>portfolio-website</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <img src="img/ChatGPT Image Apr 24, 2026, 02_00_02 AM.png" alt="" class="logo">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>UI/UX designer</p>
+                <h1>Hi,I'm <span>Abhishek</span> <br> Mishra from Delhi </h1>
+            </div>
+        </div>
+    </header>
+    <!--                      about me                              -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col1">
+                    <img src="img/WhatsApp Image 2026-03-26 at 11.53.12 PM.jpeg" >
+                </div>
+                <div class="about-col2">
+                    <h1 class="subtitle">About me</h1>
+                    <p>"I'm Abhishek — a final year CSE student from Delhi who's just getting started in the world of web development. I won't pretend I've been coding since I was 10 — I picked up HTML and CSS recently and I'm genuinely enjoying the process of building things from scratch. Outside of tech, I'm someone who stays calm under pressure, finds fun in almost everything, and never really loses myself no matter who's in the room. I'm not chasing perfection — I'm chasing growth. One project, one concept, one day at a time."</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('Experience')">Experience </p>
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="Skills">
+                        <ul>
+                     <li><span>HTML5 & CSS3</span><br> Building responsive web pages and UI designs</li>
+                     <li><span>C++ (Basic)</span><br> Fundamentals of programming and logic building</li>
+                     <li><span>Git & GitHub</span><br> Version control and project hosting</li>
+                     </ul>
+                    </div> 
+                    <div class="tab-contents" id="Experience">
+                        <ul>
+                     <li><span>Fresher</span><br> Currently seeking entry-level IT opportunities</li>
+                    <li><span>Self Learning</span><br> Building projects independently using HTML and CSS</li>
+                     </ul>
+                    </div> 
+                    <div class="tab-contents" id="Education">
+                     <ul>
+                     <li><span>B.Tech — CSE (2022-2026)</span><br> HMR Institute of Technology & Management, Delhi - 76%</li>
+                     <li><span>Class 12th — CBSE (2022)</span><br> Gagan Bharti Public School, New Delhi — 73.10%</li>
+                     <li><span>Class 10th — CBSE (2020)</span><br> Gagan Bharti Public School, New Delhi — 83.40%</li>
+                     </ul>
+                    </div> 
+
+                    
+
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    <!--                     Services           --->
+    <div id="services">
+        <div class="container">
+             <h1 class="subtitle">My Services</h1>
+             <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illum consectetur aliquid sunt id officia obcaecati architecto doloremque. Soluta vel, voluptatibus quibusdam fuga ea ullam molestias fugit ut ducimus id eaque.</p>
+                    <a href="#">Learn more</a>
+
+                </div>
+                
+                 <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illum consectetur aliquid sunt id officia obcaecati architecto doloremque. Soluta vel, voluptatibus quibusdam fuga ea ullam molestias fugit ut ducimus id eaque.</p>
+                    <a href="#">Learn more</a>
+                    
+                </div>
+                
+                 <div>
+                    <i class="fa-solid fa-mobile"></i>
+                    <h2>App Design</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illum consectetur aliquid sunt id officia obcaecati architecto doloremque. Soluta vel, voluptatibus quibusdam fuga ea ullam molestias fugit ut ducimus id eaque.</p>
+                    <a href="#">Learn more</a>
+                    
+                </div>
+             </div>
+        </div>
+    </div>
+    <!--------------------------portfolio------------>
+    <div id="portfolio">
+        <div class="container">
+         <h1 class="subtitle">MY Work</h1>
+         <div class="work-list">
+            <div class="work">
+                <img src="img/work-1.png" >
+               <div class="layer">
+                <h3>Social Media App</h3>
+                <p>this app connects with you to the multiple people around the world.you can download it via play store.</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+               </div>
+            </div>
+            <div class="work">
+                <img src="img/work-2.png" >
+                 <div class="layer">
+                <h3>Music App</h3>
+                <p>this app connects with you to the multiple people around the world.you can download it via play store.</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+               </div>
+            </div>
+            <div class="work">
+                <img src="img/work-3.png" >
+                 <div class="layer">
+                <h3>Online Shopping App</h3>
+                <p>this app connects with you to the multiple people around the world.you can download it via play store.</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+               </div>
+            </div>
+         </div>
+         <a href="#" class="btn">See more</a>
+
+        </div>
+    </div>
+   <!------  --------Contact form--------->
+
+   <div id="contact">
+       <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="subtitle">Contact Me</h1>
+                <p> <i class="fa-solid fa-paper-plane"></i>abhishek3mishra0912@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> +91 8076372722</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/profile.php?id=100087428544097"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/zone_out_abhi/"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/abhishek-mishra-267160258/"><i class="fa-brands fa-linkedin"></i></a>
+                    
+                </div>
+                <a href="img/Abhishek_Mishra_Placement_Resume_13.pdf" download class="btn btn2">Download cv</a>
+            </div>
+            <div class="contact-right">
+                <form >
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="text" name="email" placeholder="your email" required>
+                    <textarea name="Message ME" rows="6"  placeholder="Your Message" ></textarea>
+                    <button type="submit" class="btn btn2">submit</button>
+                </form>
+            </div>
+
+    </div>
+       </div>
+ 
+       <div class="copyright">
+        <p>© 2026 Abhishek Mishra. Built for learning purposes<i class="fa-solid fa-heart"></i>.</p>
+
+       </div>
+    
+   </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        
+        function opentab(tabname){
+        for(tablink of tablinks){
+        tablink.classList.remove("active-link");
+        }
+         for(tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab");
+        }
+         // ✅ ADD THESE TWO LINES
+         event.currentTarget.classList.add("active-link");
+         document.getElementById(tabname).classList.add("active-tab")
+    }
+    var sidemenu = document.querySelector("nav ul");
+
+function openmenu(){
+    sidemenu.style.right = "0";
+}
+
+function closemenu(){
+    sidemenu.style.right = "-220px";
+}
+    
+
+    </script>
+</body>
+</html>
